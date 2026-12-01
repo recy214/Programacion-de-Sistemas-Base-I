@@ -147,7 +147,7 @@ El lexer no se detiene en el primer error: los reporta todos con su línea y col
 
 ## Documentación
 
-El reporte completo (especificación, implementación, demostración funcional y conclusiones) está en [`docs/Proyecto Analizador Lexico - TopoRed.pdf`](docs/Proyecto Analizador Lexico - TopoRed.pdf).
+El reporte completo (especificación, implementación, demostración funcional y conclusiones) está en [`docs/Proyecto Analizador Lexico - TopoRed.pdf`](docs/Proyecto%20Analizador%20Lexico%20-%20TopoRed.pdf).
 
 ## Licencia
 
