@@ -17,7 +17,7 @@ TopoRed es un lenguaje de dominio específico para describir **topologías de re
 | García Hernández Jorge Eduardo | 2223330155 |
 | Gaytán González Ángel Alejandro | 2183207096 |
 | Guzmán Ortega José Emilio | 2223330161 |
-| Martínez Azuara Juan Francisco | 2223330157 |
+| Martínez Azuara Juan Francisco | 2223330175 |
 
 ## Descripción del Lenguaje
 
