@@ -84,7 +84,7 @@ proyecto integrador/
 │   ├── invalid/     ← errores1.topo ... errores6.topo (uno por tipo de error)
 │   └── salidas/     ← salida .txt generada para cada prueba
 ├── docs/
-│   ├── entregable_final.pdf
+│   ├── Proyecto Analizador Lexico - TopoRed.pdf
 │   └── diagrama_automata.png
 └── capturas/
 ```
